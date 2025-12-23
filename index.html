@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Buku Kenangan 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO -->
+<audio id="bg-music" loop playsinline>
+    <source src="music/romantis.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TAP TO PLAY (WAJIB UNTUK MOBILE) -->
+<div id="tapToPlay">
+    <div class="inner">
+        <span>💖</span>
+        <p>Sentuh layar untuk mulai</p>
+    </div>
+</div>
+
+<!-- BACKGROUND LOVE -->
+<div class="love-background"></div>
+
+<!-- BOOK -->
+<div class="book-container">
+    <div class="book">
+        <div class="page">
+            <img id="foto" src="img/foto1.jpg" alt="Kenangan">
+            <div class="text" id="teks"></div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button onclick="prevPage()">◀ Sebelumnya</button>
+        <button onclick="nextPage()">Selanjutnya ▶</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
